@@ -1,0 +1,57 @@
+html {
+    font-size: 20px;
+    background-color: rgba(170, 181, 226, 0.856);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    direction: rtl; /* علشان النص من اليمين لليسار */
+}
+
+body {
+    margin: 0;
+    padding: 20px 50px;
+}
+
+.b {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    text-align: center; /* في النص */
+    color: #222;
+    margin-top: 30px;
+}
+
+img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 20px auto; /* الصورة في المنتصف */
+    border-radius: 10px; /* لمسة ناعمة */
+    
+}
+img:hover {
+  transform: scale(1.6);
+  transition: 0.6s;
+}
+button:hover {
+   background-color: #1e90ff;
+    color: white;
+    scale: calc(
+        1.1
+    );
+    
+    cursor: pointer;
+    transition:0.6s;
+    
+}
+
+
+
+p, li {
+    line-height: 1.8;
+}
+
+button  {
+    
+    text-decoration:center;
+}
+
